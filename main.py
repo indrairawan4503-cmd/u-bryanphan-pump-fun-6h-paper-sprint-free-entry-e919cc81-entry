@@ -304,7 +304,7 @@ def on_batch(state, batch):
                 "side": "buy",
                 "mint": mint,
                 "quote_lamports": amount,
-                "max_slippage_bps": BUY_SLIP_BPS,
+                "max_slippage_bps": BUY_SLIPPAGE_BPS,
             }
         )
         b.entry_price = last_price
